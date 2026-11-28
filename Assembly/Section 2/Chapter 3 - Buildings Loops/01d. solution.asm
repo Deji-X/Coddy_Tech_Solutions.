@@ -4,5 +4,3 @@ global solve
 extern values
 solve:
     ; Write your instructions here.
-    mov rax, 0
-    ret

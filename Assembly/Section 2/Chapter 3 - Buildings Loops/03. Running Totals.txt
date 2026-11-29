@@ -1,0 +1,20 @@
+Running Totals
+
+
+
+A running total is an accumulator separate from the loop counter. Add the current term before advancing to the next one. For a range from one through a limit, the upper bound is inclusive.
+
+mov rax, 0
+mov rcx, 1
+.loop:
+cmp rcx, 4
+jg .done
+add rax, rcx
+inc rcx
+jmp .loop
+.done:
+The accumulator receives 1 + 2 + 3 + 4, giving 10.
+
+Keep the accumulator and iteration variable separate.
+
+Use these instruction excerpts inside the supplied solve routine; the challenge provides the input and output code.

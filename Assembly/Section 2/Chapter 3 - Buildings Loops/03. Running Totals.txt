@@ -2,7 +2,9 @@ Running Totals
 
 
 
-A running total is an accumulator separate from the loop counter. Add the current term before advancing to the next one. For a range from one through a limit, the upper bound is inclusive.
+A running total is an accumulator separate from the loop counter.
+Add the current term before advancing to the next one.
+For a range from one through a limit, the upper bound is inclusive.
 
 mov rax, 0
 mov rcx, 1

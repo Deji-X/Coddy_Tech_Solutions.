@@ -1,0 +1,3 @@
+Start at r8 and repeatedly add positive step r10 until reaching or exceeding target r9.
+Return the number of additions.
+Start and target are between 0 and 100; step is between 1 and 10.

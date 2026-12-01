@@ -1,1 +1,2 @@
-
+Sum every integer from r8 through r9, including both endpoints.
+Inputs satisfy 0 <= first <= last <= 50.

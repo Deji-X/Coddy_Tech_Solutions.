@@ -2,7 +2,10 @@ Skipping and Stopping
 
 
 
-A branch can skip selected work without ending the loop. A branch to the final label stops it. When skipping, still advance the counter; otherwise the same value can be tested forever.
+A branch can skip selected work without ending the loop.
+A branch to the final label stops it.
+When skipping, still advance the counter;
+otherwise the same value can be tested forever.
 
 mov rax, 0
 mov rcx, 1

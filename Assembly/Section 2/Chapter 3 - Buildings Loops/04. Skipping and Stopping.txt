@@ -23,4 +23,7 @@ The code skips 2 but advances afterward, so it adds 1 + 3 + 4.
 
 A skip path still reaches the counter update; a stop path leaves the loop.
 
-Use these instruction excerpts inside the supplied solve routine; the challenge provides the input and output code.
+Use these instruction excerpts inside the supplied solve routine;
+the challenge provides the input and output code.
+
+

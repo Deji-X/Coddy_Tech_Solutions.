@@ -28,4 +28,6 @@ the challenge provides the input and output code.
 Challenge
 
 
-Sum integers from 1 through r8, except the value equal to r9. The limit is between 0 and 30; the excluded value is between 0 and 40 and may be outside the range.
+Sum integers from 1 through r8, except the value equal to r9.
+The limit is between 0 and 30;
+the excluded value is between 0 and 40 and may be outside the range.

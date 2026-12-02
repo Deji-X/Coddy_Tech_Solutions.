@@ -25,7 +25,8 @@ A skip path still reaches the counter update; a stop path leaves the loop.
 
 Use these instruction excerpts inside the supplied solve routine;
 the challenge provides the input and output code.
-Challenge
+
+CHALLENGE
 
 
 Sum integers from 1 through r8, except the value equal to r9.

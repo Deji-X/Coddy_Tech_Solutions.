@@ -7,5 +7,8 @@ solve:
     mov rax, 0
     mov rcx, 1
 
-    
+.loop:
+    cmp rcx, 
+
+.done:
     ret

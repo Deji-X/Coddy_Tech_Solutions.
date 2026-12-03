@@ -1,1 +1,4 @@
-Add integers starting at 1, stopping before the first value equal to r9 or after reaching limit r8. Inputs satisfy 0 <= limit <= 30 and 1 <= stop <= 40. Return the sum.
+Add integers starting at 1,
+stopping before the first value equal to r9 or after reaching limit r8.
+Inputs satisfy 0 <= limit <= 30 and 1 <= stop <= 40.
+Return the sum.

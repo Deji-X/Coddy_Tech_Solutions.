@@ -2,7 +2,9 @@ AND Masks
 
 
 
-Bitwise and works independently on each bit: a result bit is one only when both operand bits are one. A mask selects bits to keep. For example, 15 is binary 1111, so masking with it keeps the low four bits.
+Bitwise and works independently on each bit:
+a result bit is one only when both operand bits are one.
+A mask selects bits to keep. For example, 15 is binary 1111, so masking with it keeps the low four bits.
 
 mov rax, 29
 and rax, 15

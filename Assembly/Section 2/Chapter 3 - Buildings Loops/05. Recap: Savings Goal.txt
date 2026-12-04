@@ -1,1 +1,2 @@
-Starting with savings r8, deposit r9 each week until reaching or exceeding goal r10. Return the weeks needed. Savings and goal are between 0 and 1000; the weekly deposit is between 1 and 100.
+Starting with savings r8, deposit r9 each week until reaching or exceeding goal r10.
+Return the weeks needed. Savings and goal are between 0 and 1000; the weekly deposit is between 1 and 100.

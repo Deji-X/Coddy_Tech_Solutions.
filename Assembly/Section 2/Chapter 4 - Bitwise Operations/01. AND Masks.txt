@@ -1,1 +1,13 @@
+AND Masks
 
+
+
+Bitwise and works independently on each bit: a result bit is one only when both operand bits are one. A mask selects bits to keep. For example, 15 is binary 1111, so masking with it keeps the low four bits.
+
+mov rax, 29
+and rax, 15
+29 is binary 11101; keeping the low four bits gives 1101, or 13.
+
+and clears bits wherever the mask has zero.
+
+Use these instruction excerpts inside the supplied solve routine; the challenge provides the input and output code.

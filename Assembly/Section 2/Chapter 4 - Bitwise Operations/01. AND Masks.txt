@@ -13,4 +13,5 @@ and rax, 15
 
 and clears bits wherever the mask has zero.
 
-Use these instruction excerpts inside the supplied solve routine; the challenge provides the input and output code.
+Use these instruction excerpts inside the supplied solve routine;
+the challenge provides the input and output code.

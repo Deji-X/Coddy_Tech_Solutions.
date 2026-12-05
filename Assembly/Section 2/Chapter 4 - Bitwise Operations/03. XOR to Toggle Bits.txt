@@ -1,0 +1,9 @@
+Bitwise xor sets a result bit when the two operand bits differ. XOR with one toggles a bit; XOR with zero preserves it. This differs from OR, which only sets selected bits.
+
+mov rax, 10
+xor rax, 3
+Binary 1010 XOR 0011 is 1001, or 9.
+
+XOR toggles exactly the positions selected by the mask.
+
+Use these instruction excerpts inside the supplied solve routine; the challenge provides the input and output code.

@@ -11,3 +11,7 @@ or sets selected bits and does not clear existing one bits.
 
 Use these instruction excerpts inside the supplied solve routine;
 the challenge provides the input and output code.
+
+CHALLENGE
+
+Enable bit position 2 in unsigned input r8 and return the updated value. Inputs are between 0 and 255.

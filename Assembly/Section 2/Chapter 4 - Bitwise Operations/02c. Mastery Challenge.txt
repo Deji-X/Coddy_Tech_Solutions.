@@ -1,0 +1,1 @@
+Two devices report flag values in r8 and r9, each between 0 and 255. Combine every enabled bit from both reports, then enable bit positions 0 and 3. Return the resulting flag value.

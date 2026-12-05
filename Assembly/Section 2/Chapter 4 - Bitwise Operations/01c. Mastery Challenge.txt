@@ -1,1 +1,1 @@
-
+Two nonnegative values arrive in r8 and r9, each at most 1000. Use masks to return how many of these two values are odd: 0, 1 or 2.

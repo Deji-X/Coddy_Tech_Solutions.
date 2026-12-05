@@ -4,8 +4,10 @@ Bit positions start at zero on the right.
 
 mov rax, 1
 or rax, 4
+
 The mask 4 sets bit position two: binary 001 becomes 101, or 5.
 
 or sets selected bits and does not clear existing one bits.
 
-Use these instruction excerpts inside the supplied solve routine; the challenge provides the input and output code.
+Use these instruction excerpts inside the supplied solve routine;
+the challenge provides the input and output code.

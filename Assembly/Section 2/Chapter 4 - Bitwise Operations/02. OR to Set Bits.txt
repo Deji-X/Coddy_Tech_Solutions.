@@ -1,4 +1,6 @@
-Bitwise or sets a result bit when either operand has a one in that position. OR with a mask enables selected flags while keeping every other bit as it was. Bit positions start at zero on the right.
+Bitwise or sets a result bit when either operand has a one in that position.
+OR with a mask enables selected flags while keeping every other bit as it was.
+Bit positions start at zero on the right.
 
 mov rax, 1
 or rax, 4

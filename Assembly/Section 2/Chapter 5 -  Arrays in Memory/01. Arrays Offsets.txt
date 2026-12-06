@@ -21,4 +21,6 @@ the challenge provides the input and output code.
 
 CHALLENGE
 
-The four input numbers are stored in the qword array values. Load and return the third element using memory addressing. Each input is between -100 and 100.
+The four input numbers are stored in the qword array values.
+Load and return the third element using memory addressing.
+Each input is between -100 and 100.

@@ -14,3 +14,10 @@ Scaled addressing multiplies the index by element size, not by the number of ele
 
 Use these instruction excerpts inside the supplied solve routine;
 the challenge provides the input and output code.
+
+
+CHALLENGE
+
+The first three inputs are values and the fourth input is an index from 0 through 2.
+Using [values + index * 8], return the selected one of the first three values.
+Values are between -100 and 100.

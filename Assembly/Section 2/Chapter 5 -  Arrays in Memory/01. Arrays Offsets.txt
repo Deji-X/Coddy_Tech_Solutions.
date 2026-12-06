@@ -1,14 +1,18 @@
-Array Offsets
+ARRAYS OFFSETS
 
+Consecutive 'dq' elements occupy eight bytes each.
+The address of zero-based element i is the base address plus 'i * 8'.
+Brackets load the value at an address;
+without brackets you are working with the address itself.
 
-
-Consecutive dq elements occupy eight bytes each. The address of zero-based element i is the base address plus i * 8. Brackets load the value at an address; without brackets you are working with the address itself.
-
-Assume values contains four qwords: 4, 7, 12, 9.
+Assume 'values' contains four qwords: '4', '7', '12', '9'.
 
 mov rax, [values + 16]
-The third element has index 2, so its byte offset is 2 * 8 = 16. Loading that location returns 12.
+
+The third element has index '2', so its byte offset is '2 * 8 = 16'.
+Loading that location returns '12'.
 
 A qword element offset is its zero-based index multiplied by eight.
 
-Use these instruction excerpts inside the supplied solve routine; the challenge provides the input and output code.
+Use these instruction excerpts inside the supplied 'solve' routine;
+the challenge provides the input and output code.

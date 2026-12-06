@@ -7,8 +7,10 @@ and shifting right by one divides by two, discarding a fractional part.
 
 mov rax, 13
 shr rax, 1
+
 Binary 1101 shifted right once becomes 0110, or 6; the low one bit is discarded.
 
 Use shr for unsigned right shifts; do not use this rule as signed division for negatives.
 
-Use these instruction excerpts inside the supplied solve routine; the challenge provides the input and output code.
+Use these instruction excerpts inside the supplied solve routine;
+the challenge provides the input and output code.

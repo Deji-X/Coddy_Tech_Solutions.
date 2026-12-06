@@ -1,10 +1,14 @@
-An address can combine a base, an index register and a scale. For example, [values + rcx * 8] loads the qword at index rcx when the destination is a 64-bit register. You must keep the index inside the allocated array.
+An address can combine a base, an index register and a scale.
+For example, [values + rcx * 8] loads the qword at index rcx when
+the destination is a 64-bit register.
+You must keep the index inside the allocated array.
 
 Assume values contains four qwords: 4, 7, 12, 9.
 
 mov rcx, 2
 mov rax, [values + rcx * 8]
-Index 2 selects byte offset 16 when the scale is eight. The qword stored there is 12.
+Index 2 selects byte offset 16 when the scale is eight.
+The qword stored there is 12.
 
 Scaled addressing multiplies the index by element size, not by the number of elements.
 

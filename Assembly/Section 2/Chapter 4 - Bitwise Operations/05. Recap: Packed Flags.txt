@@ -1,1 +1,3 @@
-
+Input r8 is an unsigned value from 0 through 255.
+First enable bit 2, then toggle bit 0, then keep only the low four bits.
+Return the result.

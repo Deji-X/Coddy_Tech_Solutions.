@@ -1,0 +1,3 @@
+Using memory loads from the four-element qword array values,
+subtract the first element from the last and return the difference.
+Each input is between -100 and 100.

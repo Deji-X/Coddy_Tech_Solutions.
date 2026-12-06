@@ -2,7 +2,8 @@ Logical Shifts
 
 
 
-shl shifts bits left and fills the low positions with zeros. shr shifts right and fills high positions with zeros. For our small nonnegative values without overflow, shifting left by one doubles and shifting right by one divides by two, discarding a fractional part.
+shl shifts bits left and fills the low positions with zeros.
+shr shifts right and fills high positions with zeros. For our small nonnegative values without overflow, shifting left by one doubles and shifting right by one divides by two, discarding a fractional part.
 
 mov rax, 13
 shr rax, 1

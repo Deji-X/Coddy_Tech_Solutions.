@@ -12,4 +12,5 @@ The qword stored there is 12.
 
 Scaled addressing multiplies the index by element size, not by the number of elements.
 
-Use these instruction excerpts inside the supplied solve routine; the challenge provides the input and output code.
+Use these instruction excerpts inside the supplied solve routine;
+the challenge provides the input and output code.

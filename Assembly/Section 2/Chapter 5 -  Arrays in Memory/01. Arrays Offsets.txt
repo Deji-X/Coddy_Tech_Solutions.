@@ -16,3 +16,9 @@ A qword element offset is its zero-based index multiplied by eight.
 
 Use these instruction excerpts inside the supplied 'solve' routine;
 the challenge provides the input and output code.
+
+
+
+CHALLENGE
+
+The four input numbers are stored in the qword array values. Load and return the third element using memory addressing. Each input is between -100 and 100.

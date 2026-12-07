@@ -1,0 +1,20 @@
+Traversing an Array
+
+
+
+An index-based loop combines the loop pattern with scaled addressing. Start at index zero and stop before the element count. Load or use one element, then advance the index by one.
+
+mov rax, 0
+mov rcx, 0
+.loop:
+cmp rcx, 4
+jae .done
+inc rax
+inc rcx
+jmp .loop
+.done:
+Indices 0, 1, 2 and 3 each produce one iteration, giving a count of four.
+
+For four qwords, access indices below four and advance the index once per element.
+
+Use these instruction excerpts inside the supplied solve routine; the challenge provides the input and output code.

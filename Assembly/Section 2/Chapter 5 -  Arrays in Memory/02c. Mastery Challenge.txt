@@ -1,1 +1,2 @@
-The first three inputs are values and the fourth is an index from 0 through 2. Load the selected value using scaled addressing, double it, and return the result. Values are between -100 and 100.
+The first three inputs are values and the fourth is an index from 0 through 2.
+Load the selected value using scaled addressing, double it, and return the result. Values are between -100 and 100.

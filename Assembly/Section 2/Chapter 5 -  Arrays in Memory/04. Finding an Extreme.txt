@@ -6,14 +6,18 @@ To find a maximum or minimum, initialize the candidate from a real element.
 Starting a maximum at zero fails when every element is negative.
 Compare each remaining element with the candidate and replace it only when better.
 
+
 mov rax, -8
 mov rbx, -3
 cmp rbx, rax
 jle .done
 mov rax, rbx
 .done:
+
+
 The second signed value is larger than -8, so it replaces the candidate.
 
 Seed an extreme from the first element, then scan the remaining elements.
 
-Use these instruction excerpts inside the supplied solve routine; the challenge provides the input and output code.
+Use these instruction excerpts inside the supplied solve routine;
+the challenge provides the input and output code.

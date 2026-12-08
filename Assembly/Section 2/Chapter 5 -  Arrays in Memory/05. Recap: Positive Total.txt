@@ -1,1 +1,2 @@
-
+Sum only the strictly positive elements of the four-input qword array values.
+Each input is between -100 and 100.

@@ -1,1 +1,4 @@
-
+Find the smallest of the four signed readings in values,
+then return how far below zero it is.
+Return 0 if all readings are nonnegative.
+Each reading is between -100 and 100.

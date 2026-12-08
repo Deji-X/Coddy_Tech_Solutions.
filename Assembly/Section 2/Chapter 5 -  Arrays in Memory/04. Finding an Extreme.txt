@@ -21,3 +21,10 @@ Seed an extreme from the first element, then scan the remaining elements.
 
 Use these instruction excerpts inside the supplied solve routine;
 the challenge provides the input and output code.
+
+
+
+CHALLENGE
+
+Return the largest signed value among the four inputs in array values,
+using an indexed scan. Inputs are between -100 and 100.

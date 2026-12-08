@@ -2,7 +2,8 @@ Finding an Extreme
 
 
 
-To find a maximum or minimum, initialize the candidate from a real element. Starting a maximum at zero fails when every element is negative. Compare each remaining element with the candidate and replace it only when better.
+To find a maximum or minimum, initialize the candidate from a real element.
+Starting a maximum at zero fails when every element is negative. Compare each remaining element with the candidate and replace it only when better.
 
 mov rax, -8
 mov rbx, -3

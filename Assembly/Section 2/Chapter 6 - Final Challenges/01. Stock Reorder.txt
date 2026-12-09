@@ -1,1 +1,3 @@
-
+Four nonnegative stock counts arrive in array values, each at most 100.
+A shelf needs a reorder when its stock is below 5.
+Return the number of shelves needing a reorder.

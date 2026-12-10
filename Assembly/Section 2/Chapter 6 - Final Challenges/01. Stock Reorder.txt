@@ -8,4 +8,5 @@ Edit solution.asm between solve: and the supplied ret.
 The locked main.asm reads the test numbers into r8, r9, r10, and r11 in order,
 and also stores them as four consecutive 8-byte integers at values.
 Unused inputs are zero. Leave your answer in rax;
-the harness prints it as one signed decimal integer followed by a newline. Keep the supplied wrapper and do not print anything yourself.
+the harness prints it as one signed decimal integer followed by a newline.
+Keep the supplied wrapper and do not print anything yourself.

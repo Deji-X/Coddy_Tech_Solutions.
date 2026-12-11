@@ -18,7 +18,8 @@ If you try to erase a key that doesn't exist in the map,
 the operation simply does nothing - no error occurs.
 
 When iterating over a map with a range-based for loop,
-each element is a std::pair containing the key and value. You can access the key with .first and the value with .second:
+each element is a std::pair containing the key and value.
+You can access the key with .first and the value with .second:
 
 for (auto pair : scores) {
     std::cout << pair.first << ": " << pair.second << std::endl;

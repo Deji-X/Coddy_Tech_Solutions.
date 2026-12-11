@@ -42,3 +42,41 @@ implementing features where users can delete entries from your application.
 #include <vector>
 #include <map>
 using namespace std;
+
+int main() {
+    // Read number of initial contacts
+    int n;
+    cin >> n;
+    
+    // Create the contacts map
+    map<string, string> contacts;
+    
+    // Read initial contacts
+    for (int i = 0; i < n; i++) {
+        string name, phone;
+        cin >> name >> phone;
+        // TODO: Add contact to the map
+    }
+    
+    // Print initial directory
+    cout << "Initial Contact Directory:" << endl;
+    // TODO: Print all contacts using range-based for loop
+    
+    // Read number of contacts to remove
+    int m;
+    cin >> m;
+    
+    // Remove contacts
+    for (int i = 0; i < m; i++) {
+        string nameToRemove;
+        cin >> nameToRemove;
+        // TODO: Remove contact using .erase() method
+    }
+    
+    // Print updated directory
+    cout << "Updated Contact Directory:" << endl;
+    // TODO: Print remaining contacts or "Directory is empty" if empty
+    
+    return 0;
+
+}

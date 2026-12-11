@@ -1,9 +1,9 @@
 /*
 Removing Pairs
 
-
-
-Sometimes you need to remove key-value pairs from your map when they're no longer needed. The .erase() method provides a straightforward way to delete elements by specifying the key you want to remove.
+Sometimes you need to remove key-value pairs from your map when they're no longer needed.
+The .erase() method provides a straightforward way to delete elements by
+specifying the key you want to remove.
 
 To remove an element from a map, simply call .erase() with the key as the argument:
 

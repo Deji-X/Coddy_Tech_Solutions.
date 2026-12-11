@@ -36,6 +36,50 @@ removing outdated information, or
 implementing features where users can delete entries from your application.
 */
 
+/*        CHALLENGE
+
+Create a program that manages a contact directory using a std::map. Your program will store contact names and phone numbers, then allow users to remove specific contacts from the directory using the .erase() method.
+
+The following inputs will be provided:
+
+An integer n representing the number of initial contacts
+Then n pairs of inputs:
+A string representing the contact name
+A string representing the phone number
+An integer m representing the number of contacts to remove
+Then m strings representing contact names to remove
+Your program should:
+
+Create a std::map<std::string, std::string> named contacts
+Read the number of initial contacts and populate the map with contact names and phone numbers
+Print the initial contact directory in the format shown below
+Read the number of contacts to remove
+For each contact name to remove, use the .erase() method to remove it from the map
+Print the updated contact directory after all removals
+Use the following exact output format:
+
+Initial directory:
+
+Initial Contact Directory:
+[contact1]: [phone1]
+[contact2]: [phone2]
+[contact3]: [phone3]
+...
+Updated directory after removals:
+
+Updated Contact Directory:
+[remaining_contact1]: [phone1]
+[remaining_contact2]: [phone2]
+...
+If the directory becomes empty after all removals, print:
+
+Updated Contact Directory:
+Directory is empty
+The contacts should be printed in the order they appear when iterating through the map (alphabetical order by contact name). Use a range-based for loop to iterate through the map both times, accessing each key-value pair with pair.first for the contact name and pair.second for the phone number. Remember that attempting to erase a contact that doesn't exist will not cause an error - the map will simply remain unchanged.
+
+
+*/
+
 
 #include <iostream>
 #include <string>

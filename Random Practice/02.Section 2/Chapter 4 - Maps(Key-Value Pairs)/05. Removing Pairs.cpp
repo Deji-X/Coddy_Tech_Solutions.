@@ -13,6 +13,9 @@ scores["Bob"] = 87;
 scores["Carol"] = 92;
 
 scores.erase("Bob"); // Removes Bob's entry completely
+
+
+
 After calling erase("Bob"), the map will only contain Alice and Carol's scores.
 If you try to erase a key that doesn't exist in the map,
 the operation simply does nothing - no error occurs.
@@ -32,3 +35,10 @@ This method is particularly useful for maintaining clean data structures,
 removing outdated information, or
 implementing features where users can delete entries from your application.
 */
+
+
+#include <iostream>
+#include <string>
+#include <vector>
+#include <map>
+using namespace std;

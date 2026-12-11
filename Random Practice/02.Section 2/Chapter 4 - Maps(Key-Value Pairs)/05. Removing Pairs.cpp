@@ -28,5 +28,7 @@ for (auto pair : scores) {
 This will print each name and score in alphabetical order,
 since std::map keeps its keys sorted automatically.
 
-This method is particularly useful for maintaining clean data structures, removing outdated information, or implementing features where users can delete entries from your application.
+This method is particularly useful for maintaining clean data structures,
+removing outdated information, or
+implementing features where users can delete entries from your application.
 */

@@ -1,9 +1,9 @@
 /*    ITERATING OVER A MAP
 
-
-
 Now that you know how to create, modify, and remove elements from a map,
-let's learn how to go through all the key-value pairs in your map. The range-based for loop provides an elegant way to iterate through every element in a std::map.
+let's learn how to go through all the key-value pairs in your map.
+The range-based for loop provides an elegant way to iterate through every element
+in a std::map.
 
 Here's the basic syntax for iterating over a map:
 

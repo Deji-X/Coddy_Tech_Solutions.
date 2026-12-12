@@ -21,7 +21,13 @@ Your program should:
 Use the following exact output format:
 
 The word "[target_word]" appears [frequency] times
-If the target word doesn't exist in the map, accessing it with the square bracket operator will automatically create an entry with a count of 0, so you can safely print the frequency without checking if the word exists first. Use wordCount[word]++ to increment the count for each word as you read it - this will create new entries with count 1 for new words, or increment existing counts for words already seen.
+If the target word doesn't exist in the map,
+accessing it with the square bracket operator will automatically create an entry
+with a count of 0,
+so you can safely print the frequency without checking if the word exists first.
+Use wordCount[word]++ to increment the count for each word as you read it -
+this will create new entries with count 1 for new words,
+or increment existing counts for words already seen.
 
 
 

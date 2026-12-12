@@ -29,8 +29,4 @@ Use wordCount[word]++ to increment the count for each word as you read it -
 this will create new entries with count 1 for new words,
 or increment existing counts for words already seen.
 
-
-
-
-
 */

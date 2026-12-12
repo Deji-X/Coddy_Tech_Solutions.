@@ -26,5 +26,8 @@ scores["Carol"] = 92;
 for (auto pair : scores) {
     std::cout << pair.first << ": " << pair.second << std::endl;
 }
-This will print each student's name followed by their score. The auto keyword automatically determines the correct type for each pair, making your code cleaner and easier to read.
+
+This will print each student's name followed by their score.
+The 'auto' keyword automatically determines the correct type for each pair,
+making your code cleaner and easier to read.
 */

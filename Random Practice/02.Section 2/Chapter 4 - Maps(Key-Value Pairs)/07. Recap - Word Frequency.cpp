@@ -30,3 +30,23 @@ this will create new entries with count 1 for new words,
 or increment existing counts for words already seen.
 
 */
+
+#include <iostream>
+#include <map>
+#include <string>
+using namespace std;
+
+int main() {
+    // Read the number of words
+    int n;
+    cin >> n;
+    
+    // Create the map to store word frequencies
+    map<string, int> wordCount;
+    
+    // TODO: Write your code here
+    // Read n words and update their counts in the map
+    // Then read the target word and output its frequency
+    
+    return 0;
+}

@@ -47,6 +47,18 @@ int main() {
     // TODO: Write your code here
     // Read n words and update their counts in the map
     // Then read the target word and output its frequency
-    
+   for (int i = 0; i < n; i++) {
+      string word;
+      cin >> word;
+
+      wordCount[word]++;
+   }
+
+      string targetWord;
+      cin >> targetWord;
+
+      cout << "The word \"" << targetWord << "\" appears "
+     << wordCount[targetWord] << " times" << endl;
+      
     return 0;
 }

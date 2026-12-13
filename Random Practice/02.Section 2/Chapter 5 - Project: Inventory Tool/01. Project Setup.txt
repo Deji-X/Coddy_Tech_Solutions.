@@ -24,4 +24,5 @@ Monitors: 12
 Inventory system is ready!
 
 
-The items should be printed in the order they appear when iterating through the map (alphabetical order by item name). Use a range-based for loop to iterate through the map, accessing each key-value pair with pair.first for the item name and pair.second for the quantity.
+The items should be printed in the order they appear when iterating through the map (alphabetical order by item name).
+Use a range-based for loop to iterate through the map, accessing each key-value pair with pair.first for the item name and pair.second for the quantity.

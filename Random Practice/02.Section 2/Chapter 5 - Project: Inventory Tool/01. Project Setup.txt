@@ -1,3 +1,4 @@
+/*
 We will build an inventory tracking tool.
 
 Create a program that sets up a basic inventory tracking system for a small store. Your program will initialize a std::map<std::string, int> to store item names and their quantities, add some initial inventory items, and display a confirmation message.
@@ -28,3 +29,4 @@ The items should be printed in the order they appear when iterating through the 
 Use a range-based for loop to iterate through the map,
 accessing each key-value pair with 'pair.first'
 for the item name and 'pair.second' for the quantity.
+*/

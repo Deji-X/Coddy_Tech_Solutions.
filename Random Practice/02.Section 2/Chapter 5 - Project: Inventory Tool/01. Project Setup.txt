@@ -4,15 +4,17 @@ Create a program that sets up a basic inventory tracking system for a small stor
 
 Your program should:
 
-Create a std::map<std::string, int> named inventory
-Add the following items to the inventory using the square bracket notation:
-"Laptops" with quantity 15
-"Mice" with quantity 42
-"Keyboards" with quantity 28
-"Monitors" with quantity 12
-Print the initial inventory showing all items and their quantities
-Print a confirmation message that the inventory system is ready
+1. Create a std::map<std::string, int> named inventory
+2. Add the following items to the inventory using the square bracket notation:
+    o "Laptops" with quantity 15
+    o "Mice" with quantity 42
+    o "Keyboards" with quantity 28
+    o "Monitors" with quantity 12
+3. Print the initial inventory showing all items and their quantities
+4. Print a confirmation message that the inventory system is ready
+
 Use the following exact output format:
+
 
 Initial Inventory Setup:
 Keyboards: 28
@@ -20,4 +22,6 @@ Laptops: 15
 Mice: 42
 Monitors: 12
 Inventory system is ready!
+
+
 The items should be printed in the order they appear when iterating through the map (alphabetical order by item name). Use a range-based for loop to iterate through the map, accessing each key-value pair with pair.first for the item name and pair.second for the quantity.

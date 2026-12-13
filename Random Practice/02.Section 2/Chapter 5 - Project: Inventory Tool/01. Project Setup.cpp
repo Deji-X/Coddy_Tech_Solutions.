@@ -30,3 +30,14 @@ Use a range-based for loop to iterate through the map,
 accessing each key-value pair with 'pair.first'
 for the item name and 'pair.second' for the quantity.
 */
+
+#include <iostream>
+#include <map>
+#include <string>
+
+using namespace std;
+
+int main() {
+    // TODO: Write yout code below
+    return 0;
+}

@@ -5,7 +5,7 @@ Create a program that sets up a basic inventory tracking system for a small stor
 
 Your program should:
 
-1. Create a 'std::map<std::string, int>' named 'inventory".
+1. Create a 'std::map<std::string, int>' named "inventory".
 2. Add the following items to the inventory using the square bracket notation:
     o "Laptops" with quantity 15
     o "Mice" with quantity 42

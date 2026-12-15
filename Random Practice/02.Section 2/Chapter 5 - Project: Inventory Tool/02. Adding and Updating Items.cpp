@@ -37,6 +37,7 @@ Use the following exact output format:
 For each inventory operation:
 
 Added [quantity] [item_name]. New total: [new_total]
+
 Final inventory:
 
 Final Inventory:
@@ -44,5 +45,11 @@ Final Inventory:
 [item2]: [quantity2]
 [item3]: [quantity3]
 ...
-The final inventory should be printed in alphabetical order by item name. Use the square bracket operator to add quantities - if the item already exists, it will add to the current quantity; if it's a new item, it will be created with the specified quantity. Remember that inventory[itemName] += quantity will work for both new and existing items because the map automatically initializes new entries with 0.
+The final inventory should be printed in alphabetical order by item name.
+Use the square bracket operator to add quantities - if the item already exists,
+it will add to the current quantity; if it's a new item,
+it will be created with the specified quantity.
+Remember that inventory[itemName] += quantity will work for
+both new and existing items because the map automatically initializes new entries with 0.
+
 */

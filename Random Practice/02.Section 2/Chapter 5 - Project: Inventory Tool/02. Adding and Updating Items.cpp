@@ -5,14 +5,15 @@ This lesson demonstrates how maps automatically handle both new entries and
 updates to existing ones.
 
 The following inputs will be provided:
+  o  An integer n representing the number of inventory operations to perform
+   
+  o  Then n pairs of inputs:
+      o  A string representing the item name
+      o  An integer representing the quantity to add
 
-An integer n representing the number of inventory operations to perform
-Then n pairs of inputs:
-A string representing the item name
-An integer representing the quantity to add
 Your program should:
 
-Start with the following initial inventory:
+1. Start with the following initial inventory:
 inventory["apples"] = 50;
 inventory["bananas"] = 30;
 inventory["oranges"] = 25;

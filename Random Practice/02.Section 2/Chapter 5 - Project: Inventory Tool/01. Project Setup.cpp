@@ -50,7 +50,6 @@ int main() {
     // 3. Display the initial inventory
     cout << "Initial Inventory Setup:" << endl;
     
-
     for (auto pair : inventory) {
         cout << pair.first << ": " << pair.second << endl;
     }

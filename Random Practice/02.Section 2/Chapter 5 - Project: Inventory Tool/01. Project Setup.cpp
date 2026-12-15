@@ -31,15 +31,32 @@ accessing each key-value pair with 'pair.first'
 for the item name and 'pair.second' for the quantity.
 */
 
+
 #include <iostream>
 #include <map>
 #include <string>
-
 using namespace std;
 
 int main() {
-    // TODO: Write yout code below
-    
-    
+    // 1. Create the inventory map
+    map<string, int> inventory;
+
+    // 2. Add initial inventory items
+    inventory["Laptops"] = 15;
+    inventory["Mice"] = 42;
+    inventory["Keyboards"] = 28;
+    inventory["Monitors"] = 12;
+
+    // 3. Display the initial inventory
+    cout << "Initial Inventory Setup:" << endl;
+
+    for (auto pair : inventory) {
+        cout << pair.first << ": " << pair.second << endl;
+    }
+
+    // 4. Print confirmation message
+    cout << "Inventory system is ready!" << endl;
+
     return 0;
 }
+

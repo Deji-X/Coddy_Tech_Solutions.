@@ -1,6 +1,8 @@
 /*
-Extend your inventory tracking system by implementing the functionality to add new items or update the quantities of existing items.
-This lesson demonstrates how maps automatically handle both new entries and updates to existing ones.
+Extend your inventory tracking system by implementing the functionality to add new
+items or update the quantities of existing items.
+This lesson demonstrates how maps automatically handle both new entries and
+updates to existing ones.
 
 The following inputs will be provided:
 

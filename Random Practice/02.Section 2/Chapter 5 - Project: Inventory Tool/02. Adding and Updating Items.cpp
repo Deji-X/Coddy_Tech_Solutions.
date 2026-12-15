@@ -22,11 +22,14 @@ Your program should:
 
 3. For each operation, read an item name and quantity
 
-4. Add the quantity to the item's current stock in the inventory map using the square bracket operator
+4. Add the quantity to the item's current stock in the inventory map using
+the square bracket operator
 
-5. Print a confirmation message for each operation showing the item name and its new total quantity
+5. Print a confirmation message for each operation showing the item name and
+its new total quantity
 
-6. After all operations, print the final inventory showing all items and their updated quantities
+6. After all operations, print the final inventory showing all items and
+their updated quantities
 
 Use the following exact output format:
 

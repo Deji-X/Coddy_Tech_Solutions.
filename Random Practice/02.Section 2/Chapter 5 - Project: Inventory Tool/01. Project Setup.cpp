@@ -53,7 +53,8 @@ int main() {
     for (auto pair : inventory) {
         cout << pair.first << ": " << pair.second << endl;
     }
-
+    // Party.
+    
     // 4. Print confirmation message
     cout << "Inventory system is ready!" << endl;
 

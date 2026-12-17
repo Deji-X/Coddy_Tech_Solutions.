@@ -21,3 +21,14 @@ push rsi        ; save rsi on top
 pop rdi         ; rdi = the old rsi
 pop rsi         ; rsi = the old rdi
 In this section the challenges call your code the way a C program calls a function. The locked main.asm puts the inputs in rdi, rsi, rdx and rcx, in that order, calls your solve, and prints the number you leave in rax. Each task says which inputs it uses. Chapter 3 explains why these registers.
+
+
+
+Challenge
+
+Easy
+solve receives two numbers: the first in rdi, the second in rsi. Swap the two registers with two push and two pop instructions, then return rdi - rsi in rax.
+
+Example: for the input 3 10 the program prints 7.
+
+Write your code in solution.asm. The locked main.asm reads the input, calls solve and prints the number in rax.

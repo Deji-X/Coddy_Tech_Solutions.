@@ -1,0 +1,23 @@
+PUSH and POP
+
+
+
+The stack is a region of memory your program uses to keep values for a short time. The register rsp (the stack pointer) holds the address of the value on top of the stack. When your program starts, rsp already points into the stack.
+
+push puts an 8-byte value on top. push rdi first subtracts 8 from rsp, then stores rdi at the new address in rsp. The stack grows down: every push moves rsp to a lower address. Real addresses are long numbers, so the examples use small ones.
+
+; rsp = 1000
+push rdi        ; rsp = 992, rdi is stored at 992
+push rsi        ; rsp = 984, rsi is stored at 984
+pop takes the top value off. pop rax copies the 8 bytes at the address in rsp into rax, then adds 8 to rsp.
+
+; rsp = 984
+pop rax         ; rax = the value from 984, rsp = 992
+pop rbx         ; rbx = the value from 992, rsp = 1000
+Push and pop can swap two registers without a third one. The first pop returns the last value pushed:
+
+push rdi        ; save rdi
+push rsi        ; save rsi on top
+pop rdi         ; rdi = the old rsi
+pop rsi         ; rsi = the old rdi
+In this section the challenges call your code the way a C program calls a function. The locked main.asm puts the inputs in rdi, rsi, rdx and rcx, in that order, calls your solve, and prints the number you leave in rax. Each task says which inputs it uses. Chapter 3 explains why these registers.

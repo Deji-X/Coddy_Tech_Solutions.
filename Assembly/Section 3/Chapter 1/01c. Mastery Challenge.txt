@@ -1,4 +1,5 @@
-solve receives three digits (0 to 9) in rdi, rsi and rdx. Rotate them with push and pop: rdi gets the value of rsi, rsi gets the value of rdx, and rdx gets the old rdi. Then return rdi * 100 + rsi * 10 + rdx in rax.
+solve receives three digits (0 to 9) in rdi, rsi and rdx.
+Rotate them with push and pop: rdi gets the value of rsi, rsi gets the value of rdx, and rdx gets the old rdi. Then return rdi * 100 + rsi * 10 + rdx in rax.
 
 Example: for the input 1 2 3 the program prints 231.
 

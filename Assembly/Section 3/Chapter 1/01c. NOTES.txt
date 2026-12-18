@@ -1,1 +1,9 @@
+The register:
+rsp ----register stack pointer---> stack pointer;
+holds the address of the value on top of the stack.
+
+push ;puts an 8-byte value on top.
+
+push rdi -----> first subtracts 8 from rsp, then stores rdi at the new address in rsp.
+
 

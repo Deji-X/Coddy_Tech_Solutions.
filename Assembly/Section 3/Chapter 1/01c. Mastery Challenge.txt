@@ -5,4 +5,5 @@ Then return rdi * 100 + rsi * 10 + rdx in rax.
 
 Example: for the input 1 2 3 the program prints 231.
 
-Write your code in solution.asm. The locked main.asm reads the input, calls solve and prints the number in rax.
+Write your code in solution.asm.
+The locked main.asm reads the input, calls solve and prints the number in rax.

@@ -1,1 +1,22 @@
+The stack returns values in the reverse order you pushed them: the last value pushed is the first one popped. This order is called LIFO, last in, first out. A stack of plates works the same way: you take the plate you put down last.
 
+Push 1, 2 and 3, and the pops return 3, 2 and 1:
+
+mov rax, 1
+push rax
+mov rax, 2
+push rax
+mov rax, 3
+push rax
+pop rbx         ; rbx = 3
+pop rcx         ; rcx = 2
+pop rdx         ; rdx = 1
+Each pop into the same register overwrites it. Popping three times into r8 leaves only the last value popped in r8, so use each value before the next pop.
+
+To throw away the top value without reading it, move the stack pointer yourself: add rsp, 8 drops one value, and add rsp, 16 drops two.
+
+push rdi
+push rsi
+add rsp, 8      ; the value from rsi is dropped
+pop rax         ; rax = rdi
+An editor keeps its undo history this way: every change is pushed, and Undo takes the newest change off the top.

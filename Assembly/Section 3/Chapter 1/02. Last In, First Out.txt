@@ -28,4 +28,5 @@ push rsi
 add rsp, 8      ; the value from rsi is dropped
 pop rax         ; rax = rdi
 
-An editor keeps its undo history this way: every change is pushed,and Undo takes the newest change off the top.
+An editor keeps its undo history this way: every change is pushed,
+and Undo takes the newest change off the top.

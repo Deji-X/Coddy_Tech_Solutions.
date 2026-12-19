@@ -16,7 +16,8 @@ pop rcx         ; rcx = 2
 pop rdx         ; rdx = 1
 
 
-Each pop into the same register overwrites it. Popping three times into r8 leaves only the last value popped in r8, so use each value before the next pop.
+Each pop into the same register overwrites it.
+Popping three times into r8 leaves only the last value popped in r8, so use each value before the next pop.
 
 To throw away the top value without reading it, move the stack pointer yourself: add rsp, 8 drops one value, and add rsp, 16 drops two.
 

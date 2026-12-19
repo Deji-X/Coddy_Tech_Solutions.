@@ -1,4 +1,5 @@
-The stack returns values in the reverse order you pushed them: the last value pushed is the first one popped.
+The stack returns values in the reverse order you pushed them:
+the last value pushed is the first one popped.
 This order is called LIFO, last in, first out. A stack of plates works the same way: you take the plate you put down last.
 
 Push 1, 2 and 3, and the pops return 3, 2 and 1:

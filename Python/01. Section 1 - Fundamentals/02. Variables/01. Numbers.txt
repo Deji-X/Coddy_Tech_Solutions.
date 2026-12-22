@@ -1,7 +1,6 @@
 Numbers
 
 
-
 Variables are containers that hold data values.
 They are used to store, manipulate, and display information within a program.
 

@@ -27,4 +27,5 @@ a = 3
 To initialize a variable of type float with the name b and the value 13.2:
 
 b = 13.2
-Note: Variable names cannot start with a number. Use underscores to separate words (e.g., player_name), not spaces or hyphens.
+Note: Variable names cannot start with a number.
+Use underscores to separate words (e.g., player_name), not spaces or hyphens.

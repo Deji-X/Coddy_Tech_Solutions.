@@ -18,3 +18,14 @@ Comments can also temporarily disable a line of code without deleting it:
 
 # print("This line will NOT run")
 print("This line will run")
+
+
+
+Challenge
+
+
+
+Turn the line that prints Goodbye! into a comment, so only Hello, Python! is printed.
+
+Add # in front of print("Goodbye!") on its line, so that line reads # print("Goodbye!")
+Don't add or delete lines

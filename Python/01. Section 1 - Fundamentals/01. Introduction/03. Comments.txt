@@ -1,1 +1,20 @@
+Comments are notes you write inside your code. Python completely ignores them - they exist only to help humans understand the code.
 
+To write a single-line comment, use the # symbol. Everything after # on that line is ignored:
+
+# This is a comment
+print("Hello!")
+A comment can also be written at the end of a line, after the code:
+
+print("Hello!")  # This prints Hello!
+For comments that span several lines, start each line with #:
+
+# This is a comment.
+# It spans several lines.
+print("Welcome!")
+Triple quotes create a string literal, not a comment. A string at the start of a module, function or class can be its docstring.
+
+Comments can also temporarily disable a line of code without deleting it:
+
+# print("This line will NOT run")
+print("This line will run")

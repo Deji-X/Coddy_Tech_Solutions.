@@ -6,7 +6,9 @@ They are used to store, manipulate, and display information within a program.
 
 In short, a variable is like a memory unit that we can access by typing the name of the variable. 
 
-Each variable has a unique name and a value that can be of different types. Python is capable of automatically detecting the variable type, which makes coding more efficient.
+Each variable has a unique name and a value that can be of different types.
+Python is capable of automatically detecting the variable type,
+which makes coding more efficient.
 
 To initialize a variable, we use the following format:
 

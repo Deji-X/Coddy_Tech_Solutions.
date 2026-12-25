@@ -1,0 +1,9 @@
+A character is a single letter, digit, or symbol (for example: 1, 6, %, b, p, ., T, etc.). Python has no separate char type: a single character is simply a string of length 1.
+
+The str (string) type is a sequence of characters.
+
+To initialize a string value in a variable, enclose it within single or double quotation marks:
+
+s1 = 'This is a string'
+s2 = "This is also a string"
+In the above example, two string variables are initialized, named s1 and s2. 

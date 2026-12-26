@@ -17,4 +17,5 @@ name = None   # Name hasn't been entered yet
 Note: None is not the same as 0, an empty string "", or False.
 Those are actual values: zero, empty text, and false.
 None means there is no value at all.
-The absence of a value is not an error: the variable exists, and what it holds is None.
+The absence of a value is not an error: the variable exists,
+and what it holds is None.

@@ -1,0 +1,4 @@
+A booking system starts with two unset fields. Set seat and guest so that both hold Python's no-value marker.
+
+Replace each ?
+Do not change the printing lines

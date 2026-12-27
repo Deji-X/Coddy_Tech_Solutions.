@@ -1,1 +1,22 @@
+Arithmetic Operators
 
+
+
+Operators are used to perform operations on values. 
+
+First we will discuss the most basic arithmetic operators, they may be familiar from math classes.
+
+Operator	Operation	Example
++	Addition	3 + 2 = 5
+-	Subtraction	3 - 2 = 1
+*	Multiplication	3 * 2 = 6
+/	Division	4 / 2 = 2.0
+Let's see a usage example.
+
+a = 3
+b = 5
+c = a + b # c holds 8
+When one expression contains several operators, Python follows the order used in maths: multiplication and division are calculated before addition and subtraction, and anything inside parentheses is calculated first.
+
+z = 7 + 3 * 2   # z holds 13, because 3 * 2 is calculated first
+z = (7 + 3) * 2 # z holds 20

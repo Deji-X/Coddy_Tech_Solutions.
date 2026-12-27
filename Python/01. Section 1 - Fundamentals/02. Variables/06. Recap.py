@@ -1,1 +1,8 @@
+# Type your code below
+k = 88
+PI = 3.14
+name = "Bob"
 
+print(f"k = {k}")
+print(f"PI = {PI}")
+print(f"name = {name}")

@@ -1,6 +1,8 @@
-You are given a code with initialization of score. (Don't delete this line!)
+You are given a code with initialization of score.
+(Don't delete this line!)
 
-Your task is to modify the score variable using arithmetic shortcuts, in this order:
+Your task is to modify the score variable using arithmetic shortcuts,
+in this order:
 
 Divide score by 2
 Add 10 to score

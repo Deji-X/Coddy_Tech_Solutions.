@@ -19,7 +19,8 @@ Usually modulo is used for checking if a number is even or odd:
 If a number is even, dividing it by 2 will leave a remainder of 0.
 If a number is odd, dividing it by 2 will leave a remainder of 1.
 To check this in code, we use the == operator,
-which checks if two values are equal to each other. For example, result == 0 asks "is result equal to 0?"
+which checks if two values are equal to each other.
+For example, result == 0 asks "is result equal to 0?"
 
 Special Case: When the dividend is smaller than the divisor, the result is simply the dividend itself.
 

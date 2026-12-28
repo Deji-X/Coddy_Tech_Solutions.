@@ -11,7 +11,8 @@ result: The remainder of the division.
 For example
 
 result = 10 % 3
-Here, 10 is divided by 3. 3 goes into 10 three times, with a remainder of 1. So, result will be 1.
+Here, 10 is divided by 3. 3 goes into 10 three times, with a remainder of 1.
+So, result will be 1.
 
 Usually modulo is used for checking if a number is even or odd:
 

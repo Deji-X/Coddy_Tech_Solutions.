@@ -22,7 +22,8 @@ To check this in code, we use the == operator,
 which checks if two values are equal to each other.
 For example, result == 0 asks "is result equal to 0?"
 
-Special Case: When the dividend is smaller than the divisor, the result is simply the dividend itself.
+Special Case: When the dividend is smaller than the divisor,
+the result is simply the dividend itself.
 
 For example:
 5 % 8 = 5

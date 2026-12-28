@@ -1,4 +1,5 @@
-Write a code that initializes three variables, x, y and z with the values 15, 4, and 23 (respectively).
+Write a code that initializes three variables,
+x, y and z with the values 15, 4, and 23 (respectively).
 
 After that, initialize the following variables:
 

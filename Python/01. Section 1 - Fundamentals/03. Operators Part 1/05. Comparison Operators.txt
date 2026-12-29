@@ -4,7 +4,8 @@ Comparison Operators
 
 Comparison operators are used to compare between two operands.
 
-Sometimes we need to check whether an operand is greater than, less than, or equal to another operand. The following table shows possible operators for comparison:
+Sometimes we need to check whether an operand is greater than,
+less than, or equal to another operand. The following table shows possible operators for comparison:
 
 Operator	Meaning	Example
 ==	Equal	1 == 2 returns false

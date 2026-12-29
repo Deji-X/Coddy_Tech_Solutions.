@@ -1,1 +1,2 @@
-You are given a code, initialize the variables a and b with integer values so that c will hold 24.
+You are given a code, initialize the variables a and b with integer
+values so that c will hold 24.

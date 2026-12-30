@@ -1,4 +1,5 @@
-Logical operators have a special table called "Truth table" that shows what the combination of logical operators returns.
+Logical operators have a special table called "Truth table"
+that shows what the combination of logical operators returns.
 
 Truth table for the and operator:
 

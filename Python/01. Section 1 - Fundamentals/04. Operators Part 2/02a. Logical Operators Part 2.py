@@ -1,6 +1,6 @@
 # Replace the values with numbers
-b1 = ?
-b2 = ?
+b1 = 3
+b2 = 3
 
 # This line checks if b1 * b2 is greater than b1 + b2
 b3 = (b1 * b2) > (b1 + b2)

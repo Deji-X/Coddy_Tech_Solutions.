@@ -1,1 +1,3 @@
+Replace the values of variables b1 and b2 with numbers so that b3 evaluates to True.
 
+b3 will be True when the multiplication of b1 and b2 is greater than their addition.

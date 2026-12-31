@@ -1,0 +1,27 @@
+Logical Operators Part 3
+
+
+In Python, you can combine multiple conditions using logical operators (and, or, not) to create more complex expressions.
+
+Let's create a condition that checks if a number is both positive and even:
+
+number = 6
+Now let's check if the number is positive:
+
+is_positive = number > 0
+Let's also check if the number is even:
+
+is_even = number % 2 == 0
+We can combine these conditions using the and operator:
+
+result = is_positive and is_even
+This evaluates to True because 6 is both positive and even.
+
+For a more direct approach, you can combine conditions without intermediate variables:
+
+result = number > 0 and number % 2 == 0
+Similarly, you can use the or operator to check if at least one condition is true:
+
+number = -4
+is_negative_or_odd = number < 0 or number % 2 != 0
+This evaluates to True because -4 is negative (even though it's not odd).

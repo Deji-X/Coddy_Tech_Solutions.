@@ -1,7 +1,7 @@
 # Replace each placeholder below with the boolean value the task describes
-b1 = False
-b2 = False
-b3 = True
+b1 = True
+b2 = True
+b3 = False
 
 # Don't change the lines below
 b4 = b1 and b2 and (not b3)

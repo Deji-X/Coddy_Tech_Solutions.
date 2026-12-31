@@ -1,1 +1,40 @@
+Logical Operators Part 4
 
+
+
+De Morgan's Laws show how to move a not inside parentheses. Each part gets its own not, and the operator flips.
+
+First Law: and becomes or. These two lines always give the same result:
+
+not (A and B)
+(not A) or (not B)
+Here are the same two lines when A is True and B is False:
+
+not (True and False)       # not False  ->  True
+(not True) or (not False)  # False or True  ->  True
+Second Law: or becomes and:
+
+not (A or B)
+(not A) and (not B)
+The same two lines when A and B are both False:
+
+not (False or False)         # not False  ->  True
+(not False) and (not False)  # True and True  ->  True
+The laws help you make a long negative condition easier to read. These two lines mean the same:
+
+not (is_raining or is_cold)
+(not is_raining) and (not is_cold)
+You can also mix and with or. Python evaluates and before or, so parentheses can change the answer:
+
+print(True or False and False)    # True or False  ->  True
+print((True or False) and False)  # True and False  ->  False
+When a condition says "A or B, and also C", put parentheses around the or part: (a or b) and c.
+
+In this example, a job application is rejected if the person has no experience and no degree, or is too young:
+
+reject = (not has_experience and not has_degree) or not is_adult
+The same line for an adult with no experience and no degree:
+
+reject = (not False and not False) or not True
+reject = True or False
+reject = True

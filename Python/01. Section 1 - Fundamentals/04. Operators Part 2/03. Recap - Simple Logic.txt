@@ -1,0 +1,9 @@
+You are given a code with variables b1, b2, and b3 that are
+set to placeholder values.
+Change each one to either True or False so that the final result b4 will be True.
+
+Important: Only change the values of b1, b2, and b3.
+Do not modify the line that calculates b4 or any other lines.
+
+Look at the expression b4 = b1 and b2 and (not b3) to understand
+what values are needed.

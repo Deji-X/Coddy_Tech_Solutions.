@@ -1,0 +1,8 @@
+Write code that checks if a person is eligible to drive. A person is eligible if ALL of the following are true:
+
+The person is at least 18 years old
+The person has a license
+The person has insurance
+The line result = age >= 18 in the editor already checks the first one. Add the other two to the same line, using has_license and has_insurance.
+
+Note: age, has_license and has_insurance are set at the top of your code. Use them in your condition: it is also checked with other values, so typing True or False yourself will not pass.

@@ -1,1 +1,8 @@
+Challenge
 
+Beginner
+Write your first if statement: if temperature is greater than 30, set message to "Hot".
+
+Otherwise message stays "Normal". You don't need to write any code for that.
+
+Note: temperature is already set for you, with a different value in each test case. Don't set it yourself, just use it.

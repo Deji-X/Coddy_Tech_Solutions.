@@ -5,14 +5,22 @@ You're helping a pet shop create a system to determine if they can sell a pet to
 
 These variables are already set for you:
 
-has_license with the value True
-has_space with the value True
-has_experience with the value False
-The first expression is already written in the editor, as an example. Write the other two:
+1. has_license with the value True
+2. has_space with the value True
+3. has_experience with the value False
 
-can_sell_regular_pet: Customer can buy a regular pet if they have EITHER a license OR experience, AND they must have space (done for you)
-can_sell_exotic_pet: Customer can buy an exotic pet if they have BOTH a license AND experience, AND they must have space
-cannot_sell_any_pet: The shop CANNOT sell any pet if the customer has NO license AND NO experience, OR they have NO space. Write NO license as not has_license
+The first expression is already written in the editor, as an example.
+Write the other two:
+
+o can_sell_regular_pet: Customer can buy a regular pet if they have EITHER a license OR experience,
+AND they must have space (done for you)
+
+o can_sell_exotic_pet: Customer can buy an exotic pet if they have BOTH a license AND experience,
+AND they must have space
+
+o cannot_sell_any_pet: The shop CANNOT sell any pet if the customer has NO license AND NO experience, OR they have NO space.
+Write NO license as not has_license
+
 Your expressions are also checked with other values of the three variables, so build each one from the variables, not from the values above.
 
 

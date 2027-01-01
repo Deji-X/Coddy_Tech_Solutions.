@@ -1,6 +1,9 @@
 # Initialize variables
-a = ?
-b = ?
+a = 2
+b = 10
+
+# a = 4
+# b = 14
 
 # Don't change below this line
 c = 0
